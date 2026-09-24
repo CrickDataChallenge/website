@@ -26,8 +26,8 @@ Join our **inter-institutional** 4-day hackathon-style event and tackle one of t
 ---
 
 ## 🧪 A sneak peak into this year's projects
-We have an exciting line-up of projects in the making! 👩‍🍳 The projects for this year's event will be revealed during the _project pitch_ on the morning of the first day.
-We won't spoil the surprises, but get ready for challenges that will test your creativity and coding skills in new ways. You might find yourself taming big imaging datasets, wrangling datasets to better understand psychosis, exploring the spatial  dimension, or deep-diving into the 'usefulness' of agentic analyses in a biomedical context. 
+We have an exciting line-up of projects in the making! 👩‍🍳 The projects for this year's event will be revealed during the _project pitch_ on the morning of the first day. <br>
+We won't spoil the surprises, but get ready for challenges that will test your creativity and coding skills in new ways. You might find yourself taming big imaging datasets, wrangling datasets to better understand psychosis, exploring the spatial  dimension, or deep-diving into the 'usefulness' of agentic analyses in a biomedical context. <br>
 Whatever the challenge, this year's line-up offers a unique chance to collaborate, learn, and push the boundaries of data-driven biomedical research.
 
 
