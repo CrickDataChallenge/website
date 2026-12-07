@@ -6,7 +6,7 @@ _Are you ready to take on a challenging data problem and apply your computationa
 
 Join our **inter-institutional** 4-day hackathon-style event and tackle one of the projects proposed by Crick scientists!
 
-> **This year's event is funded by the UKRI-funded network [DisCouRSE](https://discourse-network.github.io/projects/1-49-crick-data-challenge/).**
+> **Our 2026 edition was supported by the UKRI-funded network [DisCouRSE](https://discourse-network.github.io/projects/1-49-crick-data-challenge/).**
 
 
 ![DisCouRSE network logo](images/DisCouRSE-Logo-Light.svg)
@@ -14,7 +14,6 @@ Join our **inter-institutional** 4-day hackathon-style event and tackle one of t
 ---
 ### Quick navigation 
 - 🧪[A sneak peak into this year's projects](#-a-sneak-peak-into-this-years-projects)
-- 📝 [Participant applications](#-participant-sign-ups-are-now-open)
 - ⚙️ [How does it work?](#-how-does-it-work)
 - 💭 [Thoughts from past CDC attendees](#what-previous-participants-loved-most-about-the-data-challenge)
 - 👥 [Thoughts from previous project leads](#-thoughts-from-previous-project-leads)
@@ -25,20 +24,15 @@ Join our **inter-institutional** 4-day hackathon-style event and tackle one of t
 
 ---
 
-## 🧪 A sneak peak into this year's projects
-We have an exciting line-up of projects in the making! 👩‍🍳 The projects for this year's event will be revealed during the _project pitch_ on the morning of the first day. <br>
-We won't spoil the surprises, but get ready for challenges that will test your creativity and coding skills in new ways. You might find yourself taming big imaging datasets, wrangling datasets to better understand psychosis, exploring the spatial  dimension, or deep-diving into the 'usefulness' of agentic analyses in a biomedical context. <br>
-Whatever the challenge, this year's line-up offers a unique chance to collaborate, learn, and push the boundaries of data-driven biomedical research.
-
-
-## 📝 Participant sign-ups are now OPEN
-As a participant, you will join one of the various projects submitted by Crick scientists. You will work in a team with 5-10 other participants to find a potential solution to the challenge presented.
-
-Applications are open for academic institutions in the London area. Apply by the **15th October, 16:00**:
-* [Non-Crick applicants](https://forms.cloud.microsoft/e/K5m5V6XCpP)
-* [Crick applicants](https://forms.cloud.microsoft/e/U7uQywufM2)
-
-[Get in touch](mailto:data-challenge@crick.ac.uk) if you would like to ask any questions about the event. 
+## 🧪 A sneak peak into the 2026 projects
+We had an exciting line-up of projects! The 6 selected projects for the 2026 edition were revealed during the _project pitch_ on the morning of the first day. <br>
+In the spirit of open science, we are currently publishing the GitHub repositories for all projects:
+* [1: Seromics analysis in schizophrenia](https://github.com/FrancisCrickInstitute/CDC26-Proj1-Polisetty)
+* [2: Spatial integration of protein and RNA data](https://github.com/FrancisCrickInstitute/CDC26-Proj2-Wood-Mulder)
+* [3: Evolutionary analysis of HIV and the immune landscape](https://github.com/FrancisCrickInstitute/CDC26-Proj3-Hare)
+* [4: Streaming and analysis of 3D High Throughput Tomography lymph nodes](https://github.com/FrancisCrickInstitute/CDC26-Proj4-Ariza)
+* [5: Extending AtomFlow to metal-containing ligands](https://github.com/FrancisCrickInstitute/CDC26-Proj5-Yip)
+* [6: Assessing transcriptional changes in Alzheimer's Disease datasets with AI agents](https://github.com/FrancisCrickInstitute/CDC26-Proj6-Gamill-Boot)
 
 ---
 
